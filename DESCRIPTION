@@ -1,0 +1,19 @@
+Package: rk.lookup
+Type: Package
+Title: An RKWard plugin for looking up values using the 'lookup'
+        package. Features a single interface for both Vector-based
+        lookup and Excel-style Vlookup.
+Version: 0.0.1
+Date: 2025-12-22
+Author: Alfonso Cano
+Maintainer: Alfonso Cano <alfonso.cano@correo.buap.mx>
+Enhances: rkward
+Description: An RKWard plugin for looking up values using the 'lookup'
+        package. Features a single interface for both Vector-based
+        lookup and Excel-style Vlookup.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyLoad: yes
+URL: https://github.com/AlfCano/rk.lookup
+Authors@R: person(given="Alfonso", family="Cano",
+        email="alfonso.cano@correo.buap.mx", role=c("aut", "cre"))

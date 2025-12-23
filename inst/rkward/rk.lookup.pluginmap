@@ -1,0 +1,72 @@
+<!DOCTYPE
+	rkpluginmap
+>
+<document
+	base_prefix=""
+	namespace="LookupVlookup"
+	id="LookupVlookup_rkward"
+	po_id="LookupVlookup_rkward"
+	priority="medium"
+>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<about
+		name="rk.lookup"
+		shortinfo="An RKWard plugin for looking up values using the 'lookup' package. Features a single interface for both Vector-based lookup and Excel-style Vlookup."
+		longinfo="An RKWard plugin for looking up values using the 'lookup' package. Features a single interface for both Vector-based lookup and Excel-style Vlookup."
+		version="0.0.1"
+		releasedate="2025-12-22"
+		url="https://github.com/AlfCano/rk.lookup"
+		license="GPL (&gt;= 3)"
+	>
+		<author
+			given="Alfonso"
+			family="Cano"
+			email="alfonso.cano@correo.buap.mx"
+			role="aut, cre"
+		/>
+	</about>
+	<require
+		map="rkward::menu"
+	/>
+	<require
+		map="rkward::embedded"
+	/>
+	<components>
+		<component
+			id="cmp_LookupVlookupLookupVlookp"
+			label="Lookup / Vlookup"
+			type="standard"
+			file="plugins/LookupVlookup.xml"
+		>
+		</component>
+	</components>
+	<hierarchy>
+		<menu
+			id="data"
+			label="Data"
+		>
+			<entry
+				component="cmp_LookupVlookupLookupVlookp"
+			/>
+		</menu>
+	</hierarchy>
+	<!--
+		<context
+			id="x11"
+		>
+		</context>
+	-->
+	<!--
+		<context
+			id="import"
+		>
+		</context>
+	-->
+</document>

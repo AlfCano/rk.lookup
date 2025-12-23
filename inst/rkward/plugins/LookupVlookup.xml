@@ -1,0 +1,55 @@
+<!DOCTYPE rkplugin >
+<document>
+	<!--
+		this code was generated using the rkwarddev package.
+	perhaps don't make changes here, but in the rkwarddev script instead!
+	-->
+	<code file="LookupVlookup.js" />
+	<help file="LookupVlookup.rkh" />
+	<!--
+		<dependencies>
+		</dependencies>
+	-->
+	<logic>
+		<!--
+			<convert id="!edit!" sources="!edit!" mode="equals" standard="!edit!" />
+		-->
+		<!--
+			<connect governor="!edit!.state" client="!edit!.enabled" />
+		-->
+	</logic>
+	<dialog label="Lookup / Vlookup">
+		<row id="row_vLMVESSSVS">
+			<varselector id="var_selector" />
+			<column id="clm_rLMVESSSVS">
+				<radio id="method" label="Lookup Method">
+					<option label="Vector (lookup::lookup)" value="lookup" checked="true" />
+					<option label="Excel Style (lookup::vlookup)" value="vlookup" />
+				</radio>
+				<tabbook id="tbbk_Settings" label="Settings">
+					<tab label="Vector Settings" id="tab_VctrSttn">
+						<column id="clm_vrTVKVMVVR">
+							<varslot id="x_var" label="Target Vector (x)" source="var_selector" />
+							<varslot id="key_var" label="Key Vector (Match)" source="var_selector" />
+							<varslot id="val_var" label="Value Vector (Return)" source="var_selector" />
+						</column>
+					</tab>
+					<tab label="Vlookup Settings" id="tab_VlkpSttn">
+						<column id="clm_vLVTDDRCNI">
+							<varslot id="vl_val" label="Lookup Value (Target)" source="var_selector" />
+							<varslot id="vl_dict" label="Dictionary Dataframe" source="var_selector" classes="data.frame" />
+							<input label="Result Column (Name or Index)" id="vl_col" initial="2" />
+							<input label="Lookup Column (Name or Index)" id="vl_key_col" initial="1" />
+						</column>
+					</tab>
+				</tabbook>
+				<frame label="No Match Options" id="frm_NMtchOpt">
+					<input label="Custom No-Match Value (Default: NA)" id="nomatch_val" />
+					<checkbox id="nomatch_quote" label="Treat as Character (Quote)" value="1" checked="true" />
+				</frame>
+				<saveobject label="Save Result as" checkable="true" checked="true" initial="lookup_result" id="save_obj" />
+				<preview label="Preview" id="prv_Preview" mode="data" />
+			</column>
+		</row>
+	</dialog>
+</document>
